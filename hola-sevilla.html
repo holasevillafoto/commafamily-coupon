@@ -76,6 +76,11 @@ img{display:block;max-width:100%;}
 .room-price{text-align:right;flex-shrink:0;}
 .room-price .p{font-size:20px;font-weight:700;color:var(--ink);}
 .room-price .u{font-size:12px;color:var(--muted);}
+.room-price .p2{font-size:13px;font-weight:700;color:var(--orange-d);margin-top:3px;white-space:nowrap;}
+.room-price .p2 span{font-size:10.5px;font-weight:600;color:var(--muted);}
+.season-note{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-bottom:16px;font-size:13px;line-height:1.75;color:var(--ink);}
+.season-note b{color:var(--orange-d);}
+.season-note .sub{color:var(--muted);font-size:12px;margin-top:4px;}
 @media(max-width:520px){.room{flex-wrap:wrap;}.room-price{text-align:left;width:100%;}}
 
 /* AMENITIES */
@@ -140,7 +145,7 @@ img{display:block;max-width:100%;}
 <main>
 <h1 class="title">안녕세비야</h1>
 <div class="addr">Calle General Castaños 27, Sevilla · <a href="https://maps.app.goo.gl/SFVfg14BCNf8ThVD9" target="_blank">지도 보기</a></div>
-<p class="lead">세비야 센트로 한복판에서, 여행자와 함께하는 편안한 한인 게스트하우스. 이제 도미토리 없이 독립 객실로만 편안하게!</p>
+<p class="lead">세비야 센트로 한복판에서, 여행자와 함께하는 편안한 한인 게스트하우스. 도미토리부터 개인실·원룸·투룸까지, 여행 스타일에 맞게 편안하게!</p>
 <div class="pills">
 <span class="pill">🇰🇷 한인 게스트하우스</span>
 <span class="pill">🏛️ 대성당 도보 4분</span>
@@ -162,7 +167,7 @@ img{display:block;max-width:100%;}
 <div class="eyebrow">About the stay</div>
 <h2>숙소 소개</h2>
 <div class="quote"><b>🎉 2018년부터 세비야 센트로에서, 편안한 하룻밤을 선물합니다.</b></div>
-<p>안녕세비야는 세비야 대성당에서 도보 4분, 센트로 한가운데에 자리한 한인 게스트하우스입니다. 여럿이 함께 쓰는 도미토리 없이, 편안한 휴식과 프라이버시를 위해 독립된 객실로만 운영해요.</p>
+<p>안녕세비야는 세비야 대성당에서 도보 4분, 센트로 한가운데에 자리한 한인 게스트하우스입니다. 합리적인 도미토리부터 프라이버시가 보장되는 개인실·원룸·투룸까지 갖춰, 다양한 여행 스타일에 맞게 편안하게 머무를 수 있어요.</p>
 <p>낯선 도시에서도 집처럼 편안하도록, 한국인 호스트가 24시간 소통하며 여행 정보와 꿀팁까지 함께 나눠 드립니다. 세비야 여행의 시작과 끝을 안녕세비야에서 편안하게 만드세요.</p>
 <div class="cards2">
 <div class="card">
@@ -170,7 +175,7 @@ img{display:block;max-width:100%;}
 <ul>
 <li>세비야 센트로 중심, 대성당 도보 4분</li>
 <li>알카사르 · 산타크루스 지구 도보권</li>
-<li>1인실 · 2인실 · 3인실 · 원룸 · 투룸 (도미토리 없음)</li>
+<li>도미토리 · 1인실 · 2인실 · 3인실 · 원룸 · 투룸</li>
 <li>한국인 호스트 24시간 소통</li>
 </ul>
 </div>
@@ -191,50 +196,69 @@ img{display:block;max-width:100%;}
 <div class="eyebrow">Rooms</div>
 <h2>객실 안내</h2>
 
+<div class="season-note">
+요금은 <b>일반 시즌</b> 기준이며, <b>성수기</b>에는 성수기 요금이 적용돼요.<br>
+<span class="sub">🌸 성수기 = 부활절 주간 · 세비야 봄 축제 · 크리스마스 기간 &nbsp;|&nbsp; 결제: 예약금(한화 입금) + 잔금(현지 유로) · 예약 당일 네이버 유로 환율 기준</span>
+</div>
+
+<div class="rooms-sub">도미토리</div>
+
+<div class="room">
+<img class="room-img" src="hola-dorm-m.jpg" alt="남성 도미토리">
+<div class="room-body"><div class="room-name">남성 도미토리 (2베드)</div><div class="room-note">남성 전용 · 2인 1실 · 합리적인 가격</div></div>
+<div class="room-price"><div class="p">€35</div><div class="u">/ 박 · 1인</div><div class="p2">성수기 €40</div></div>
+</div>
+
+<div class="room">
+<img class="room-img" src="hola-dorm-f.jpg" alt="여성 도미토리">
+<div class="room-body"><div class="room-name">여성 도미토리 (3베드)</div><div class="room-note">여성 전용 · 3인 1실 · 합리적인 가격</div></div>
+<div class="room-price"><div class="p">€35</div><div class="u">/ 박 · 1인</div><div class="p2">성수기 €40</div></div>
+</div>
+
 <div class="rooms-sub">안녕세비야 본관</div>
 
 <div class="room">
 <img class="room-img" src="hola-101.jpg" alt="1인실">
 <div class="room-body"><div class="room-name">1인실</div><div class="room-note">혼자 여행하는 분께 딱 맞는 아늑한 개인실</div></div>
-<div class="room-price"><div class="p">€50</div><div class="u">/ 박</div></div>
+<div class="room-price"><div class="p">€50</div><div class="u">/ 박 · 일반</div><div class="p2">성수기 €60</div></div>
 </div>
 
 <div class="room">
 <img class="room-img" src="hola-102.jpg" alt="2인실">
 <div class="room-body"><div class="room-name">2인실</div><div class="room-note">2인 여행객을 위한 편안한 객실</div></div>
-<div class="room-price"><div class="p">€80</div><div class="u">/ 박</div></div>
+<div class="room-price"><div class="p">€80</div><div class="u">/ 박 · 일반</div><div class="p2">성수기 €95</div></div>
 </div>
 
 <div class="room">
 <div class="room-noimg">3인실</div>
 <div class="room-body"><div class="room-name">3인실</div><div class="room-note">일행·가족과 함께 넉넉하게</div></div>
-<div class="room-price"><div class="p">€110</div><div class="u">/ 박</div></div>
+<div class="room-price"><div class="p">€110</div><div class="u">/ 박 · 일반</div><div class="p2">성수기 €125</div></div>
 </div>
 
 <div class="room">
 <img class="room-img" src="hola-studio.jpg" alt="원룸">
-<div class="room-body"><div class="room-name">원룸</div><div class="room-note">2인 기준 · 1인 추가 €25 · 최대 3인</div></div>
-<div class="room-price"><div class="p">€105</div><div class="u">/ 박 (2인)</div></div>
+<div class="room-body"><div class="room-name">원룸</div><div class="room-note">방·거실·욕실·주방 · 2인 기준 · 최대 3인 · 1인 추가 €25 (성수기 €30) · 엘베 없는 3층</div></div>
+<div class="room-price"><div class="p">€105</div><div class="u">/ 박 (2인) · 일반</div><div class="p2">성수기 €125</div></div>
 </div>
 
 <div class="room">
 <img class="room-img" src="hola-tworoom.jpg" alt="투룸">
-<div class="room-body"><div class="room-name">투룸</div><div class="room-note">2인 기준 · 1인 추가 €25 · 최대 5인 · 가족·단체에 좋아요</div></div>
-<div class="room-price"><div class="p">€115</div><div class="u">/ 박 (2인)</div></div>
+<div class="room-body"><div class="room-name">투룸</div><div class="room-note">방2·욕실2·주방·테라스 · 2인 기준 · 최대 5인 · 1인 추가 €25 (성수기 €30) · 엘베 없는 3·4층</div></div>
+<div class="room-price"><div class="p">€115</div><div class="u">/ 박 (2인) · 일반</div><div class="p2">성수기 €135</div></div>
 </div>
 
-<div class="rooms-sub">또시기네 (별관)</div>
+<div class="rooms-sub">또시기네 (별관) · 1–2인 전용</div>
 
 <div class="room">
-<div class="room-noimg">또시기네<br>1인실</div>
-<div class="room-body"><div class="room-name">또시기네 · 1인실</div><div class="room-note">조용하고 아늑한 별관 개인실</div></div>
-<div class="room-price"><div class="p">€60</div><div class="u">/ 박</div></div>
+<img class="room-img" src="hola-tosigi-1.jpg" alt="또시기네 1인실">
+<div class="room-body"><div class="room-name">또시기네 · 1인실</div><div class="room-note">조용하고 아늑한 별관 개인실 · Plaza Nueva 도보 2분 · 엘베 있음 · 고양이가 살아요!</div></div>
+<div class="room-price"><div class="p">€60</div><div class="u">/ 박 · 일반</div><div class="p2">성수기 €70</div></div>
 </div>
 
 <div class="room">
-<div class="room-noimg">또시기네<br>2인실</div>
-<div class="room-body"><div class="room-name">또시기네 · 2인실</div><div class="room-note">2인 여행객을 위한 별관 객실</div></div>
-<div class="room-price"><div class="p">€90</div><div class="u">/ 박</div></div>
+<img class="room-img" src="hola-tosigi-2.jpg" alt="또시기네 2인실">
+<div class="room-body"><div class="room-name">또시기네 · 2인실 (트윈 베드)</div><div class="room-note">2인 여행객을 위한 별관 객실 · Plaza Nueva 도보 2분 · 엘베 있음 · 고양이가 살아요!</div></div>
+<div class="room-price"><div class="p">€90</div><div class="u">/ 박 · 일반</div><div class="p2">성수기 €100</div></div>
 </div>
 </section>
 
@@ -254,7 +278,7 @@ img{display:block;max-width:100%;}
 </div>
 <div class="benefit">
 <b>💬 카카오톡 직접 예약 혜택</b>
-<p style="margin-top:10px;line-height:1.9;">✓ 카카오톡 예약 시 민다·마이리얼트립보다 <b style="color:var(--orange-d);">약 10% 저렴</b><br>✓ 개인실 <b style="color:var(--orange-d);">4박 이상</b> → 빨래 서비스 1회 무료<br>✓ 원룸·투룸 <b style="color:var(--orange-d);">4박 이상</b> → 봉지라면 · 햇반 1회 제공</p>
+<p style="margin-top:10px;line-height:1.9;">✓ 카카오톡 직접 예약 시 민다·마이리얼트립보다 <b style="color:var(--orange-d);">약 10% 저렴</b><br>✓ <b style="color:var(--orange-d);">4박 이상</b> → 봉지라면 · 햇반 1회 제공<br>✓ <b style="color:var(--orange-d);">5박 이상</b> → 세탁(빨래) 서비스 1회 무료</p>
 </div>
 </section>
 
@@ -273,7 +297,7 @@ img{display:block;max-width:100%;}
 <h2>이용 안내</h2>
 <p>· <b>조식</b> — 매일 아침, 갓 구운 빵과 카페 콘 레체를 즐기는 스페인식 브런치 산책</p>
 <p>· <b>체크인 / 체크아웃</b> — 예약 확정 후 카카오톡으로 상세 안내드립니다.</p>
-<p>· <b>예약 문의</b> — 궁금한 점은 카카오톡(hola1223) 또는 아래 채널로 편하게 연락 주세요.</p>
+<p>· <b>예약 문의</b> — 궁금한 점은 카카오톡(holasevilla2018) 또는 아래 채널로 편하게 연락 주세요.</p>
 </section>
 </main>
 
@@ -297,7 +321,7 @@ img{display:block;max-width:100%;}
 <div class="fld"><label>예약자 이름</label><input type="text" id="nm" placeholder="이름"></div>
 <a class="btn primary" href="https://www.theminda.com/main/view.php?goodsno=1310" target="_blank">민다로 예약하기</a>
 <a class="btn" href="https://accommodation.myrealtrip.com/union/products/5008284" target="_blank">마이리얼트립으로 예약</a>
-<button class="btn kakao" onclick="kakao()">카카오톡 문의 · hola1223</button>
+<button class="btn kakao" onclick="kakao()">카카오톡 문의 · holasevilla2018</button>
 <div class="book-note">실제 예약·결제·확정은 각 채널에서 진행돼요. 날짜·인원은 참고용으로, 문의 시 알려주시면 빠르게 안내해 드려요.</div>
 </div>
 </aside>
@@ -328,8 +352,8 @@ secs.forEach(function(s){io.observe(s);});
 // kakao
 function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},3200);}
 function kakao(){
-  if(navigator.clipboard){navigator.clipboard.writeText('hola1223').then(function(){toast('카카오톡 ID \'hola1223\' 복사됨! 카톡에서 검색해 문의하세요 💬');},function(){toast('카카오톡 ID: hola1223 (검색해서 문의하세요)');});}
-  else{toast('카카오톡 ID: hola1223 (검색해서 문의하세요)');}
+  if(navigator.clipboard){navigator.clipboard.writeText('holasevilla2018').then(function(){toast('카카오톡 ID \'holasevilla2018\' 복사됨! 카톡에서 검색해 문의하세요 💬');},function(){toast('카카오톡 ID: holasevilla2018 (검색해서 문의하세요)');});}
+  else{toast('카카오톡 ID: holasevilla2018 (검색해서 문의하세요)');}
 }
 </script>
 </body>
